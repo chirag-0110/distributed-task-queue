@@ -1,0 +1,33 @@
+{
+  "name": "distributed-task-queue",
+  "version": "1.0.0",
+  "description": "A distributed task queue built from Redis primitives with rate limiting, retries, dead-letter queues, and a real-time dashboard",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "demo": "tsx examples/demo.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dashboard": "cd dashboard && npm run dev"
+  },
+  "keywords": ["task-queue", "distributed", "redis", "rate-limiter", "dead-letter-queue"],
+  "author": "Chirag Sharma",
+  "license": "MIT",
+  "dependencies": {
+    "fastify": "^5.2.1",
+    "@fastify/websocket": "^11.0.2",
+    "@fastify/cors": "^10.0.2",
+    "ioredis": "^5.4.2",
+    "nanoid": "^5.1.2",
+    "pino-pretty": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/ws": "^8.5.14",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.1.1"
+  }
+}
